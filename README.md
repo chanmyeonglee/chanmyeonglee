@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🏆 Algorithm Tier
-[![Solved.ac Profile]( https:// mazassumnida.wtf / api / v2 / generate_badge?boj=chanmyeonglee )]( https:// solved.ac / chanmyeonglee )
+[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=chanmyeonglee)](https://solved.ac/chanmyeonglee)
 
 ### 📈 Cumulative Contributions
 ![Cumulative Commits](./cumulative_commits.png)
