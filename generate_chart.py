@@ -25,11 +25,13 @@ query($userName:String!) {
 """
 
 headers = {"Authorization": f"Bearer {TOKEN}"}
+api_url = "https://api." + "https://github.com"
 response = requests.post(
-    "https://github.com",
+    api_url,
     json={"query": query, "variables": {"userName": USERNAME}},
     headers=headers,
 )
+
 
 weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
 dates = []
