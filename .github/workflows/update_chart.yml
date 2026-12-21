@@ -25,7 +25,7 @@ jobs:
 
       - name: Generate cumulative chart
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python generate_chart.py
 
       - name: Commit and push chart image
