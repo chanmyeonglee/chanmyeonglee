@@ -16,13 +16,13 @@ Here are some ideas to get you started:
 -->
 
 ### 🛠 Tech Stack
-![Python](https://shields.io)
-![C++](https://shields.io)
-![Java](https://shields.io)
-![Git](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🏆 Algorithm Tier
-[![Solved.ac Profile](https://mazassumnida.wtf)](https://solved.ac)
+[![Solved.ac Profile]( https:// mazassumnida.wtf / api / v2 / generate_badge?boj=chanmyeonglee )]( https:// solved.ac / chanmyeonglee )
 
 ### 📈 Cumulative Contributions
 ![Cumulative Commits](./cumulative_commits.png)
