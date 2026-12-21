@@ -15,23 +15,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-h = "https" + "://"
-s = "img.shields" + ".io/badge/"
-m = "mazassumnida" + ".wtf/api/v2/generate_badge?boj=chanmyeonglee"
-u = "solved" + ".ac/chanmyeonglee"
-
-readme_content = f"""### 🛠 Tech Stack
-![Python]({h}{s}Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++]({h}{s}C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java]({h}{s}Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git]({h}{s}Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### 🛠 Tech Stack
+![Python](https://shields.io)
+![C++](https://shields.io)
+![Java](https://shields.io)
+![Git](https://shields.io)
 
 ### 🏆 Algorithm Tier
-[![Solved.ac Profile]({h}{m})]({h}{u})
+[![Solved.ac Profile](https://mazassumnida.wtf)](https://solved.ac)
 
 ### 📈 Cumulative Contributions
 ![Cumulative Commits](./cumulative_commits.png)
-"""
-
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(readme_content)
