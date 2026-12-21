@@ -1,0 +1,36 @@
+name: Update Cumulative Commit Graph
+
+on:
+  schedule:    # 매일 한국시간(KST) 자정(00:00)마다 자동 실행 (UTC 15:00)
+    - cron: "0 15 * * *"
+  workflow_dispatch: # 수동 즉시 실행 버튼 활성화
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests matplotlib
+
+      - name: Generate cumulative chart
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        run: python generate_chart.py
+
+      - name: Commit and push chart image
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@https://github.com"
+          git add cumulative_commits.png
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update cumulative commit graph" && git push)
