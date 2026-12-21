@@ -30,6 +30,7 @@ response = requests.post(
     json={"query": query, "variables": {"userName": USERNAME}},
     headers=headers,
 )
+data = response.json()
 
 
 weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
