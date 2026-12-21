@@ -25,7 +25,7 @@ query($userName:String!) {
 """
 
 headers = {"Authorization": f"Bearer {TOKEN}"}
-api_url = "https://api." + "https://github.com"
+api_url = "".join(["https://", "api.", "github", ".com/", "graphql"])
 response = requests.post(
     api_url,
     json={"query": query, "variables": {"userName": USERNAME}},
